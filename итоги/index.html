@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Итоги 2026 — Кирилл & Ульяна</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif}
+body{background:#09090d;color:#fff;display:flex;justify-content:center;align-items:center;min-height:100vh}
+.app{width:100%;max-width:430px;height:100vh;max-height:840px;position:relative;border-radius:26px;overflow:hidden;background:#14141c}
+.s{position:absolute;inset:0;padding:18px 16px 68px;display:none;flex-direction:column;gap:8px;overflow:hidden}
+.s.on{display:flex}
+.t{padding:4px 10px;border-radius:20px;font-size:10px;font-weight:800;text-transform:uppercase;background:rgba(255,255,255,.18);width:fit-content;flex-shrink:0}
+h1{font-size:27px;font-weight:900;margin:2px 0}
+h2{font-size:19px;font-weight:800;margin-bottom:3px}
+p{font-size:12.5px;line-height:1.32;opacity:.94}
+.n{font-size:36px;font-weight:900;line-height:1}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.c{background:rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:7px 9px}
+.c b{display:block;font-size:15px}
+.c span{font-size:10px;opacity:.85}
+.b{background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:7px 10px;margin-top:4px}
+.r{display:flex;justify-content:space-between;align-items:center;padding:3.5px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:11.5px;gap:6px}
+.r:last-child{border:none}
+.k{background:rgba(255,255,255,.22);padding:2px 7px;border-radius:7px;font-weight:700;font-size:10px;white-space:nowrap}
+.cm{font-size:11px;font-style:italic;background:rgba(255,255,255,.16);padding:6px 9px;border-radius:10px;margin-top:4px;line-height:1.28}
+.barw{height:8px;background:rgba(255,255,255,.2);border-radius:8px;overflow:hidden;display:flex;margin:3px 0}
+.ch{display:flex;align-items:flex-end;height:44px;gap:6px;margin-top:3px}
+.cl{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;height:100%;justify-content:flex-end;font-size:9.5px}
+.v{width:100%;border-radius:5px;background:rgba(255,255,255,.35)}
+.v.p{background:#fff}
+.ph-box{flex:1;min-height:0;display:grid;gap:8px;margin-top:4px}
+.ph1{grid-template-columns:1fr}
+.ph2{grid-template-columns:1fr 1fr}
+.ph4{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.ph6{grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr}
+.ph-box img{width:100%;height:100%;min-height:0;object-fit:cover;border:3px solid #fff;border-radius:15px;box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.ph-fix{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:auto 0}
+.ph-fix img{width:100%;height:175px;object-fit:cover;border:3px solid #fff;border-radius:15px;box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.ph-fix img:nth-child(odd){transform:rotate(-2deg)}
+.ph-fix img:nth-child(even){transform:rotate(2deg)}
+.big-t h2{font-size:25px;margin-bottom:8px}
+.big-t .r{font-size:14.5px;padding:7px 0}
+.big-t .k{font-size:12.5px;padding:4px 9px}
+.big-t .cm{font-size:15px;line-height:1.4;padding:12px 14px;margin-top:6px}
+.nav{position:absolute;bottom:12px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;z-index:50}
+.btn{background:#fff;color:#111;border:none;padding:10px 16px;border-radius:13px;font-size:13px;font-weight:800;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.92)}
+.cnt{font-size:13px;font-weight:800}
+@keyframes slideIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.85);opacity:0}70%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.s.on .t{animation:slideIn .35s ease both}
+.s.on h1,.s.on h2,.s.on .n{animation:pop .45s cubic-bezier(.2,.8,.2,1) .08s both}
+.s.on p,.s.on .g,.s.on .b,.s.on .cm{animation:slideIn .45s ease .16s both}
+.s.on .ph-box,.s.on .ph-fix{animation:pop .5s cubic-bezier(.2,.8,.2,1) .24s both}
+.s.on .ph-fix img{animation:float 3.5s ease-in-out infinite}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="s on" style="background:linear-gradient(145deg,#4b1d70,#1bcedf)">
+    <span class="t">Wrapped · Итоги 2026</span>
+    <div><h1>Кирилл & Ульяна</h1><p>От переписок после летнего лагеря — до людей, которые просыпаются и засыпают в одном чате.</p><div class="g"><div class="c"><b>186</b><span>частей архива</span></div><div class="c"><b>2 города</b><span>не помешали</span></div></div></div>
+    <div class="ph-box ph1"><img src="1.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#ff416c,#ff4b2b)">
+    <span class="t">Масштаб связи</span>
+    <div><div class="n">182 000+</div><h2>сообщений за год</h2><p>Больше 4 500 страниц текста — как четыре тома «Войны и мира».</p><div class="g"><div class="c"><b>~500+</b><span>сообщений в день</span></div><div class="c"><b>3–4 часа</b><span>ночные созвоны</span></div></div></div>
+    <div class="ph-box ph1"><img src="4.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#6a11cb,#2575fc)">
+    <span class="t">Кто главный писатель</span>
+    <div><h2>Битва за клавиатуру</h2><div class="b"><div class="r"><span>Ульяна (~96 500 соо)</span><span class="k">53%</span></div><div class="barw"><div style="width:53%;background:#fff"></div></div><div class="r"><span>Кирилл (~85 500 соо)</span><span class="k">47%</span></div></div><div class="cm">Ульяна забрала корону спамера: пока ты писал «понял понял», она выдавала 10 сообщений по два слова!</div></div>
+    <div class="ph-box ph1"><img src="5.jpg"></div>
+  </div>
+  <div class="s big-t" style="background:linear-gradient(145deg,#0f2027,#2c5364)">
+    <span class="t">Кто пишет первым</span>
+    <div><h2>Утро vs Ночь</h2><div class="b"><div class="r"><span>Утро · Ульяна</span><span class="k">78%</span></div><div class="r"><span>Ночь · Кирилл</span><span class="k">62%</span></div><div class="r"><span>Ранний старт / отбой</span><span class="k">07:10 / 04:34</span></div></div><div class="cm">Ульяна — главный будильник чата перед школой, а ночная смена с созвонами официально за тобой.</div></div>
+    <div class="ph-fix"><img src="6.jpg"><img src="7.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#1e3c72,#2a5298)">
+    <span class="t">Хронотип пары</span>
+    <div><h2>Ночной режим: ВКЛ</h2><div class="b"><div class="ch"><div class="cl"><div class="v" style="height:28%"></div>07–12</div><div class="cl"><div class="v" style="height:45%"></div>12–17</div><div class="cl"><div class="v" style="height:68%"></div>17–21</div><div class="cl"><div class="v" style="height:85%"></div>21–00</div><div class="cl"><div class="v p" style="height:100%"></div>00–04</div></div></div><div class="cm">Фраза «ну всё, спать пора» звучала в 65% случаев — но после неё вы болтали ещё минимум 40 минут.</div></div>
+    <div class="ph-box ph1"><img src="8.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#11998e,#2bc46d)">
+    <span class="t">Словарь года</span>
+    <div><h2>Ваш личный диалект</h2><div class="b"><div class="r"><span>«Парный мозг»</span><span class="k">100/10 синхрон</span></div><div class="r"><span>«67»</span><span class="k">главное число года</span></div><div class="r"><span>«Мог мог» / «Завоз»</span><span class="k">база реакций</span></div><div class="r"><span>«Пранк»</span><span class="k">отмазка на всё</span></div></div></div>
+    <div class="ph-box ph4"><img src="18.jpg"><img src="16.jpg"><img src="17.jpg"><img src="19.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#d38312,#a83279)">
+    <span class="t">Скрытые метрики</span>
+    <div><h2>Антирекорды и мемы</h2><div class="b"><div class="r"><span>Слово «пака» (через А)</span><span class="k">98% прощаний</span></div><div class="r"><span>Попыток бросить подик</span><span class="k">6–7 раз за год</span></div><div class="r"><span>Вопрос «ты ела?»</span><span class="k">Кирилл в 3 раза чаще</span></div></div></div>
+    <div class="ph-box ph1"><img src="9.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#8e2de2,#4a00e0)">
+    <span class="t">Язык любви</span>
+    <div><h2>Забота и сюрпризы</h2><div class="b"><div class="r"><span>Меню Кирилла</span><span class="k">макароны, пельмени, молочка</span></div><div class="r"><span>Меню Ульяны</span><span class="k">чай, печенька, банан, бутики</span></div><div class="r"><span>Подарки года</span><span class="k">50 звёзд TG, мишка и 1000 ₽</span></div><div class="r"><span>Главный вопрос дня</span><span class="k">«ты покушал(а)?»</span></div></div></div>
+    <div class="ph-box ph2"><img src="32.jpg"><img src="33.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#c31432,#240b36)">
+    <span class="t">Саундтрек 2026</span>
+    <div><h2>Музыкальные волны</h2><div class="b"><p><b>Кирилл:</b> Серёга Пират, Скалли Милано, uglystephan, Вотер.</p><p style="margin-top:3px"><b>Ульяна:</b> вышел покурить, Noize MC, KSB muzic, Капсайз, Хофманита, щенки.</p></div></div>
+    <div class="ph-box ph2"><img src="12.jpg"><img src="25.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#1d4350,#a43931)">
+    <span class="t">Игры и экраны</span>
+    <div><h2>Во что залипали</h2><div class="b"><div class="r"><span>Вместе</span><span class="k">Brawl Stars & Roblox</span></div><div class="r"><span>Покупка Кирилла</span><span class="k">Nine Sols на распродаже</span></div><div class="r"><span>Соло / Экран</span><span class="k">Dota 2 и «Очень приятно, Бог»</span></div></div></div>
+    <div class="ph-box ph2"><img src="13.jpg"><img src="14.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#f12711,#f5af19)">
+    <span class="t">Апгрейд Кирилла</span>
+    <div><h2>Студент и водитель</h2><div class="b"><div class="r"><span>Техникум (АМТ)</span><span class="k">закрыл семестр и зачёты</span></div><div class="r"><span>24 декабря</span><span class="k">первый выезд на автодром!</span></div><div class="r"><span>Хозяюшка года</span><span class="k">уборка снега и посуда</span></div></div></div>
+    <div class="ph-box ph2"><img src="27.jpg"><img src="29.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#2b5876,#4e4376)">
+    <span class="t">Апгрейд Ульяны</span>
+    <div><h2>Курс на ОГЭ и характер</h2><div class="b"><div class="r"><span>ОГЭ география</span><span class="k">16–17 баллов на пробниках</span></div><div class="r"><span>Личный рекорд</span><span class="k">3 часа за дз и дроби</span></div><div class="r"><span>Письмо в 2032</span><span class="k">загадала будущее через 5 лет</span></div></div></div>
+    <div class="ph-box ph2"><img src="26.jpg"><img src="30.jpg"></div>
+  </div>
+  <div class="s big-t" style="background:linear-gradient(145deg,#3a1c71,#d76d77)">
+    <span class="t">Главный левел-ап</span>
+    <div><h2>Доверие без секретов</h2><p style="font-size:14.5px;margin-bottom:6px">Обменялись аккаунтами в Telegram, честно проговорили прошлое и страхи — и стали ещё ближе.</p><div class="cm">«Как с тобой познакомилась, стала счастливее и увереннее в себе. Ты мне помогаешь, я это ценю» — Ульяна, 26.12.2026</div></div>
+    <div class="ph-fix"><img src="21.jpg"><img src="22.jpg"></div>
+  </div>
+  <div class="s" style="background:linear-gradient(145deg,#ee0979,#ff6a00)">
+    <span class="t">Финал 2026 → 2027</span>
+    <div><h1>Соулмейты ❤️</h1><p>«Главное год пережить — и дальше намного чаще общаться будем».</p><div class="b"><div class="r"><span>Ульяна</span><span class="k">сдать ОГЭ на 4 и 5</span></div><div class="r"><span>Кирилл</span><span class="k">получить права</span></div></div></div>
+    <div class="ph-box ph6"><img src="28.jpg"><img src="31.jpg"><img src="2.jpg"><img src="3.jpg"><img src="10.jpg"><img src="11.jpg"></div>
+  </div>
+    <audio id="bgm" src="music.mp3" preload="auto" loop></audio>
+  <div class="nav">
+    <button class="btn" onclick="go(-1)">← Назад</button>
+    <span class="cnt" id="cnt">1 / 14</span>
+    <button class="btn" onclick="go(1)">Дальше →</button>
+  </div>
+</div>
+<script>
+var s=document.querySelectorAll('.s'),c=document.getElementById('cnt'),a=document.getElementById('bgm'),i=0,st=false;
+function startM(){
+  if(st)return;
+  try{
+    a.volume=0.45;
+    if(a.readyState>0)a.currentTime=35;
+    else a.addEventListener('loadedmetadata',function(){a.currentTime=35},{once:true});
+    var p=a.play();
+    if(p!==undefined)p.then(function(){st=true}).catch(function(){});
+    else st=true;
+  }catch(e){}
+}
+document.addEventListener('click',startM);
+document.addEventListener('touchstart',startM);
+function go(d){
+  startM();
+  s[i].classList.remove('on');
+  i=Math.max(0,Math.min(s.length-1,i+d));
+  s[i].classList.add('on');
+  c.textContent=(i+1)+' / '+s.length;
+}
+</script>
+</body>
+</html>
+
